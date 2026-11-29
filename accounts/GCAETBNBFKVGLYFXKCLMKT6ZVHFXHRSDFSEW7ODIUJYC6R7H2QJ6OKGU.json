@@ -1,9 +1,9 @@
 {
   "address": "GCAETBNBFKVGLYFXKCLMKT6ZVHFXHRSDFSEW7ODIUJYC6R7H2QJ6OKGU",
-  "name": "SkyHitz",
+  "name": "SkyHitz Legacy",
   "tags": [
     "issuer"
   ],
   "domain": "skyhitz.io",
-  "version": 1
+  "version": 2
 }
