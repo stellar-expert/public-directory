@@ -1,0 +1,10 @@
+{
+  "address": "GCTLKX5RREZU45UNVTKC6RXGF23QY56NWTRNDVHU5VVUGI6Y5HACHYUG",
+  "name": "Scam",
+  "tags": [
+    "malicious",
+    "unsafe"
+  ],
+  "domain": "stellar-go.com",
+  "version": 0
+}
