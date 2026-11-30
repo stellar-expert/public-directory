@@ -1,0 +1,10 @@
+{
+  "address": "GB35PMF6PD5K4E427JJT76GKTG7HDP5BVOOJVIC2BTOYO3S2LGFCR32N",
+  "name": "Scam",
+  "tags": [
+    "malicious",
+    "unsafe"
+  ],
+  "domain": "stellar-go.com",
+  "version": 0
+}
