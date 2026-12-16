@@ -1,10 +1,9 @@
 {
   "address": "CAOAWPLNVWVHR5TMNLNT2EWXLVXCNUWVFIMV4C7OJWDGCKFI7RTUB5EU",
-  "name": "Redstone Updater",
+  "name": "Templar",
   "tags": [
-    "defi",
-    "infra"
+    "defi"
   ],
-  "domain": "redstone.finance",
-  "version": 0
+  "domain": "templarfi.org",
+  "version": 1
 }
