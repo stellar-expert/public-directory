@@ -3,8 +3,9 @@
   "name": "MYKOBO",
   "tags": [
     "anchor",
-    "issuer"
+    "issuer",
+    "unsafe"
   ],
   "domain": "mykobo.co",
-  "version": 0
+  "version": 1
 }
