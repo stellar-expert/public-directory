@@ -1,0 +1,10 @@
+{
+  "address": "GDORQPFITF3Q2QK5C637XFTHGK5C6AK377FEEPF44NHPAKJY7R26F746",
+  "name": "Drainer",
+  "tags": [
+    "malicious",
+    "unsafe"
+  ],
+  "domain": "stellar.fyi",
+  "version": 0
+}
